@@ -59,8 +59,90 @@
     alt="Search"
   >
 
-  <!-- User -->
- 
+   <!-- User -->
+   <div class="shrink-0">
+
+    <img
+      src="./src/users/User Alt (2).png"
+      alt="User"
+      onclick="
+        document.getElementById('user-menu').classList.toggle('hidden');
+        document.getElementById('overlay').classList.toggle('hidden');
+      "
+      class="cursor-pointer shrink-0"
+    >
+
+    <div
+      id="overlay"
+      onclick="
+        document.getElementById('user-menu').classList.add('hidden');
+        this.classList.add('hidden');
+      "
+      class="hidden fixed inset-0 bg-black/30 z-40">
+    </div>
+
+    <div
+      id="user-menu"
+      class="hidden fixed top-20 left-1/2 -translate-x-1/2 lg:w-146.75 md:w-130 md:h-92 h-auto w-[calc(100vw-48px)] lg:h-113.5 bg-white z-50 watch:top-2 watch:w-[calc(100vw-24px)] watch:max-h-[calc(100vh-16px)] watch:overflow-y-auto">
+
+      <div class="lg:w-138.75 md:w-120 md:h-90 w-full h-auto lg:h-97.5 lg:my-8 md:my-8 my-3 mx-auto px-3 md:px-0 flex flex-col justify-start items-start watch:my-1 watch:px-1.5">
+
+        <p class="text-[#525252] font-sans font-bold mx-auto text-center lg:text-[20px] md:text-[18px] text-[15px] watch:text-[10px]">
+          خوش آمدید
+        </p>
+
+        <div class="w-full md:h-40 h-auto lg:h-51 flex flex-col lg:mt-8 md:mt-6 mt-3 watch:mt-1">
+
+          <input class="border-[#B8B8B8] border lg:h-10.5 md:h-10.5 h-8 lg:w-138.5 md:w-120 w-full pr-4 md:pr-6 text-[#A3A3A3] font-sans lg:text-[16px] md:text-[16px] text-[12px] watch:h-5 watch:text-[9px] watch:pr-1.5" type="text" placeholder="شماره همراه">
+
+          <input class="border-[#B8B8B8] border lg:h-10.5 md:h-10.5 h-8 lg:w-138.5 md:w-120 w-full mt-2 md:mt-4 pr-4 md:pr-6 text-[#A3A3A3] font-sans lg:text-[16px] md:text-[16px] text-[12px] watch:h-5 watch:text-[9px] watch:pr-1.5 watch:mt-1" type="text" placeholder="کلمه عبور">
+
+          <p class="text-[11px] md:text-[14px] font-sans text-[#B8B8B8] underline mt-1 md:mt-2 watch:text-[7px] watch:mt-0.5">
+            کلمه عبور خود را فراموش کرده‌اید؟
+          </p>
+
+          <button class="group w-full h-8 md:h-11.5 border border-[#3D3D3D] hover:bg-[#3D3D3D] flex items-center justify-center mt-3 md:mt-6 watch
+
+:h-5 watch:mt-1">
+            <p class="text-[12px] md:text-[14px] font-bold font-sans text-[#3D3D3D] group-hover:text-[#F5F5F5] watch:text-[9px]">
+              ورود
+            </p>
+          </button>
+
+        </div>
+
+        <div class="flex w-full h-auto flex-row items-center lg:mt-8 md:mt-5 mt-3 watch:mt-1">
+          <div class="flex-1 h-[0.75px] bg-[#7A7A7A]"></div>
+
+          <p class="font-sans mx-3 md:mx-4 text-[10px] md:text-[12px] text-[#7A7A7A] whitespace-nowrap watch:text-[7px] watch:mx-1">
+            ورود از طریق
+          </p>
+
+          <div class="flex-1 h-[0.75px] bg-[#7A7A7A]"></div>
+        </div>
+
+        <div class="w-full h-8 md:h-10 lg:mt-8 md:mt-5 mt-3 mx-auto flex flex-row items-center justify-center gap-x-2 md:gap-x-3.75 mb-2 lg:mb-0 md:mb-0 watch:h-6 watch:mt-1 watch:mb-1 watch:gap-x-1">
+
+          <div class="flex-1 min-w-0 lg:w-67.5 md:w-auto w-auto h-8 md:h-10 border border-[#B8B8B8] flex justify-center items-center gap-x-1 md:gap-x-2 watch:h-6">
+            <p class="text-[10px] md:text-[12px] font-sans text-[#7A7A7A] whitespace-nowrap watch:hidden">
+              ورود با گوگل
+            </p>
+            <img class="w-3 h-3 md:w-auto md:h-auto object-contain" src="./src/images/payment/google.png" alt="آیکون گوگل">
+          </div>
+
+          <div class="flex-1 min-w-0 lg:w-67.5 md:w-auto w-auto h-8 md:h-10 border border-[#B8B8B8] flex justify-center items-center gap-x-1 md:gap-x-2 watch:h-6">
+            <p class="text-[10px] md:text-[12px] font-sans text-[#7A7A7A] whitespace-nowrap watch:hidden">
+              ورود با ایمیل
+            </p>
+            <img class="w-3 h-3 md:w-auto md:h-auto object-contain" src="./src/images/payment/Envelope.png" alt="آیکون ایمیل">
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+
+  </div>
   <!-- Drawer سبد خرید -->
   <div class="drawer drawer-end w-fit shrink-0">
 
