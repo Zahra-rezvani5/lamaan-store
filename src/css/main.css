@@ -1,11 +1,26 @@
 @import "tailwindcss";
-@font-face{
-    font-family:IranSans;
-    src: url(../fonts/Iranian\ Sans.ttf);
 
+/* Apple Watch */
+@custom-variant watch (@media (max-width: 240px));
+
+@media (max-width: 240px) {
+    html,
+    body {
+        max-width: 100%;
+        overflow-x: hidden;
+    }
 }
+
+@font-face {
+    font-family: IranSans;
+    src: url(../fonts/Iranian\ Sans.ttf);
+}
+
 @plugin "daisyui";
 
-@theme{
+@theme {
     --font-sans: IranSans;
+
+    /* Apple Watch */
+    --breakpoint-watch: 200px;
 }
